@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goyi and Sree</title>
+<meta name="claude:search" content="A wedding website for Sreenath and Gopika with a save the date, a live countdown, their love story in chapters, an event timeline with the venue and map link, an RSVP form and a guestbook wall of blessings. Styled like a Kerala backwater evening with Chinese fishing nets, deep lagoon teal, ivory and marigold. Also a wedding invitation, save the date page or wedding story site.">
+<meta property="og:title" content="Goyi and Sree">
+<meta property="og:description" content="Our story filled with love and adventure. 13 February 2027, Village Canopy, Kumbalangi.">
+<meta property="og:image" content="https://i.ibb.co/4R1RRcdx/first-Photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--lagoon:#0d3a3a;--deep:#072424;--ivory:light-dark(#f6f0e1,#10201f);--card:light-dark(#fffaf0,#16302e);--ink:light-dark(#1d2b2a,#ece4d2);--soft:light-dark(#566664,#a9b8b3);--gold:#d9a441;--marigold:#e8892b;--line:light-dark(#e3d7bd,#2a4644)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--gold);background:var(--gold);color:#1b1407;font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.kasavu{height:14px;background:linear-gradient(var(--gold),var(--gold)) 0 3px/100% 2px no-repeat,linear-gradient(var(--gold),var(--gold)) 0 9px/100% 5px no-repeat}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(8px);color:#f3ead6}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.mono{font-family:Italiana,serif;font-size:26px;letter-spacing:.04em;text-decoration:none}
+nav.top ul{display:flex;gap:22px;list-style:none;margin:0 auto;padding:0;font-size:14px}
+nav.top ul a{text-decoration:none;opacity:.85}nav.top ul a:hover{opacity:1;color:var(--gold)}
+nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:760px){nav.top ul{display:none}nav.top .btn{margin-left:auto}}
+</style>
+<nav class="top"><div class="wrap">
+  <a class="mono" href="#home">G &amp; S</a>
+  <ul><li><a href="#home">Save the date</a></li><li><a href="#story">Our journey</a></li><li><a href="#celebration">Celebration</a></li><li><a href="#venue">Venue</a></li><li><a href="#wishes">Love notes</a></li></ul>
+  <button class="btn" data-rsvp>RSVP</button>
+</div></nav>
+
+<style>
+.hero{position:relative;background:var(--lagoon);color:#f5ecd8;overflow:hidden}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;min-height:calc(100svh - 64px);padding-top:48px;padding-bottom:64px}
+.hero .lead{font-size:15px;color:var(--gold);font-weight:700}
+.names{font-family:Italiana,serif;font-weight:400;font-size:clamp(56px,10vw,118px);line-height:.95;margin:14px 0 6px}
+.names em{display:block;font-family:Fraunces,serif;font-style:italic;font-size:.42em;color:var(--gold);margin:6px 0}
+.hero blockquote{margin:18px 0 28px;font:italic 19px/1.5 Fraunces,serif;max-width:30em;opacity:.92}
+.when{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:16px;margin-bottom:26px}
+.when b{color:var(--gold);font-weight:700}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:440px;margin-bottom:28px}
+.count div{background:rgba(7,36,36,.55);border:1px solid rgba(217,164,65,.45);border-radius:14px;padding:12px 6px;text-align:center}
+.count b{display:block;font:600 34px/1 Fraunces,serif}.count span{font-size:12px;opacity:.8}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.frame{justify-self:center;width:min(100%,380px);aspect-ratio:4/5;border-radius:200px 200px 22px 22px;border:6px solid var(--gold);padding:8px;background:rgba(7,36,36,.4);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.frame>div{width:100%;height:100%;border-radius:190px 190px 14px 14px;overflow:hidden;background:linear-gradient(160deg,#18524f,#0a2b2b);display:grid;place-items:center;text-align:center;font:italic 20px Fraunces,serif;color:var(--gold)}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;text-align:left}.frame{width:min(80%,320px);order:-1}}
+</style>
+<header class="hero" id="home">
+  <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3436"/><stop offset=".55" stop-color="#155250"/><stop offset=".78" stop-color="#c7793a"/><stop offset="1" stop-color="#e8a24b"/></linearGradient>
+      <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743c"/><stop offset=".25" stop-color="#2a4f4a"/><stop offset="1" stop-color="#072424"/></linearGradient>
+      <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a"/><stop offset=".6" stop-color="#f2a548" stop-opacity=".9"/><stop offset="1" stop-color="#f2a548" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1440" height="700" fill="url(#sky)"/>
+    <circle cx="1080" cy="640" r="120" fill="url(#sun)"/>
+    <rect y="690" width="1440" height="210" fill="url(#water)"/>
+    <g fill="#0a2828" opacity=".9">
+      <path d="M0 700 C120 660 200 672 300 690 L300 700Z"/>
+      <path d="M520 700 c40-30 90-34 140-10 c30-26 80-22 110 10Z"/>
+    </g>
+    <g fill="#082222">
+      <path d="M1300 700 l4-120 6 0 4 120z"/><path d="M1282 590 q30-60 60-2 q-30-20-60 2z"/><path d="M1270 615 q35-45 72 0 q-36-15-72 0z"/>
+      <path d="M1380 700 l3-150 6 0 3 150z"/><path d="M1360 560 q34-62 68 0 q-34-22-68 0z"/><path d="M1352 588 q40-48 82 0 q-40-16-82 0z"/>
+      <path d="M40 700 l3-130 5 0 3 130z"/><path d="M22 580 q28-56 58 0 q-28-18-58 0z"/>
+    </g>
+    <g stroke="#082222" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M760 705 L900 430 M760 705 L1040 470 M900 430 L1040 470"/>
+      <path d="M900 430 Q930 560 960 640 Q1000 560 1040 470"/>
+    </g>
+    <g stroke="#082222" stroke-width="1.4" fill="none" opacity=".85">
+      <path d="M900 430 L960 640 L1040 470 M915 470 L1025 500 M930 520 L1008 540 M944 575 L990 590"/>
+      <path d="M920 450 L952 620 M980 452 L968 630 M1010 462 L980 615"/>
+    </g>
+    <g stroke="#082222" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+      <path d="M300 705 L380 540 M300 705 L470 560 M380 540 L470 560"/>
+      <path d="M380 540 Q400 610 418 655 Q445 610 470 560"/>
+    </g>
+    <path d="M600 760 q40 14 90 0 l-10 14 q-35 8-70 0z" fill="#061d1d"/>
+    <path d="M640 760 l0-22 3 0 0 22z" fill="#061d1d"/>
+    <g stroke="#f3c172" stroke-width="2" opacity=".5"><path d="M1020 720h120M1040 740h80M1055 760h50M1000 790h40"/></g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="lead">We are getting married</div>
+      <h1 class="names">Sreenath <em>&amp;</em> Gopika</h1>
+      <blockquote>"Love is our greatest adventure, and we can't wait to start this journey together."</blockquote>
+      <div class="when"><span><b>Saturday</b> 13 February 2027</span><span><b>At</b> Village Canopy, Kumbalangi</span></div>
+      <div class="count" id="count" aria-live="polite">
+        <div><b id="cd-d">0</b><span>days</span></div><div><b id="cd-h">0</b><span>hours</span></div><div><b id="cd-m">0</b><span>mins</span></div><div><b id="cd-s">0</b><span>secs</span></div>
+      </div>
+      <div class="actions"><button class="btn" data-rsvp>Share attendance</button><a class="btn ghost" href="#wishes">Leave a blessing</a></div>
+    </div>
+    <div class="frame"><div><img src="https://i.ibb.co/cSGMdsZ7/ourfav.jpg" alt="Sreenath and Gopika" data-photo><span hidden>Goyi &amp; Sree</span></div></div>
+  </div>
+</header>
+<div class="kasavu"></div>
+
+<style>
+.story{padding:88px 0 40px}
+.sec-head{max-width:640px;margin:0 auto 56px;text-align:center}
+.sec-head .lead{color:var(--marigold);font-weight:700;font-size:15px}
+.sec-head h2{font-size:clamp(34px,5vw,50px);margin:8px 0 14px}
+.sec-head p{font:italic 19px/1.5 Fraunces,serif;color:var(--soft);margin:0}
+.chap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;margin-bottom:80px}
+.chap:nth-child(even) .pic{order:2}
+.chap .pic{border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(150deg,var(--lagoon),#1d5c58);box-shadow:0 20px 40px rgba(7,36,36,.18);display:grid;place-items:center}
+.chap .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.chap .pic span{font:italic 22px Fraunces,serif;color:var(--gold)}
+.chap .num{font:italic 18px Fraunces,serif;color:var(--marigold)}
+.chap h3{font-size:clamp(28px,3.6vw,40px);margin:4px 0 16px}
+.chap p{margin:0 0 14px;max-width:62ch}
+.chap .q{font:italic 18px/1.5 Fraunces,serif;color:var(--soft);border-left:3px solid var(--gold);padding-left:14px}
+@media(max-width:820px){.chap{grid-template-columns:1fr;gap:24px}.chap:nth-child(even) .pic{order:0}}
+</style>
+<section class="story wrap" id="story">
+  <div class="sec-head"><div class="lead">Our journey</div><h2>Two parallel lines, one story</h2><p>"Some souls are destined to orbit each other long before they ever collide."</p></div>
+  <div>
+    <article class="chap">
+      <div class="pic"><img src="https://i.ibb.co/359F1Rdk/Us-Gibli.webp" alt="Gopika and Sreenath, illustrated" data-photo><span hidden>Parallel lines</span></div>
+      <div><div class="num">Chapter one</div><h3>Parallel lines</h3>
+        <p>For years, they were two parallel lines cutting through the exact same crowded city. They traveled the same roads every morning, grabbed coffee at the same local spots, and sat in the very same dim theaters, completely oblivious to the person sitting just a few rows away. They shared a zip code, but their worlds were oceans apart.</p></div>
+    </article>
+    <article class="chap">
+      <div class="pic"><img src="https://i.ibb.co/4R1RRcdx/first-Photo.jpg" alt="Their first photo together" data-photo><span hidden>Two horizons</span></div>
+      <div><div class="num">Chapter two</div><h3>Two lives, two horizons</h3>
+        <p>Their origins belonged to different corners of Kerala. Gopika, born in Karoor, Thrissur, was a whirlwind of athletic energy from the start. Her childhood was defined by the red dirt of sports fields, early morning drills, and an unyielding competitive drive. She moved cities to chase her athletic dreams, rapidly becoming one of the state's elite athletes, with medals at the school, state and national levels. As the proud captain of Kerala's Women Softball team, she led them to a national championship. Having conquered the field, she chose stability and public service, and secured a government position at the Taluk Office in Chalakudy.</p>
+        <p>Sreenath, born in Palluruthy, Ernakulam, lived a teenage life driven by curiosity rather than a single track. He wanted to be a writer, then the wonders of science pulled him toward a Bachelor of Science. But fate had one more pivot in store: a fascination with microprocessors opened the door to programming. Sreenath found his true calling in logic and code. He graduated as his batch topper, landed a coveted role at Infosys, and later moved to inTEUtion, driven by a deep desire to build, create, and leave an impact on the world.</p></div>
+    </article>
+    <article class="chap">
+      <div class="pic"><img src="https://i.ibb.co/F4dpR7F7/first-Message.jpg" alt="The first message" data-photo><span hidden>The first message</span></div>
+      <div><div class="num">Chapter three</div><h3>The digital spark</h3>
+        <p>Two distinct forces, one grounded in discipline, teamwork and public service, the other fueled by innovation, code and entrepreneurial dreams. They were completely out of sync, until a digital algorithm and a ticking clock intervened.</p>
+        <p>At the beginning of 2025, both Gopika and Sreenath installed Bumble. Sreenath's subscription was down to the wire, but fate only needs a fraction of a second to rewrite a story. He came across a profile that stood out from the endless noise and, taking a leap of faith, used one of his last messages:</p>
+        <p class="q">"I've seen your Instagram profile, your contents are really impressive."</p>
+        <p>That single message made them cross paths.</p></div>
+    </article>
+    <article class="chap">
+      <div class="pic"><img src="https://i.ibb.co/nqBg5gBT/Favourite.jpg" alt="Their favourite memory" data-photo><span hidden>Forever</span></div>
+      <div><div class="num">Chapter four</div><h3>The beautiful mess of forever</h3>
+        <p>What followed wasn't a seamless fairy tale, but something much better: it was real. They started to chat, became friends, fell in love, they fought, they broke up and took a break of almost half a year, then started talking again.</p>
+        <p>The time apart didn't fade their bond; it only proved how deeply it ran. They had good days, bad days, worst days, and still they chose each other. And now, they are getting married.</p>
+        <p class="q">"The parallel lines have finally converged, and the next chapter is just beginning."</p></div>
+    </article>
+  </div>
+</section>
+
+<style>
+.duo{background:var(--lagoon);color:#f3ead6;padding:64px 0}
+.duo .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.duo figure{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/2;background:#0a2d2d;display:grid;place-items:center}
+.duo img{width:100%;height:100%;object-fit:cover;display:block}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(transparent,rgba(5,26,26,.85));font:italic 22px Fraunces,serif}
+@media(max-width:700px){.duo .wrap{grid-template-columns:1fr}}
+</style>
+<section class="duo"><div class="wrap">
+  <figure><img src="https://i.ibb.co/M5c6fHvN/US.jpg" alt="Goyi and Sree" data-photo><figcaption>Together, we paint our own vibrant world.</figcaption></figure>
+  <figure><img src="https://i.ibb.co/WW12V4rp/WE.jpg" alt="Sreenath and Gopika" data-photo><figcaption>You are my favourite shade of life.</figcaption></figure>
+</div></section>
+
+<style>
+.celebration{padding:88px 0}
+.events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;position:relative}
+.ev .t{font:600 40px/1 Fraunces,serif;color:var(--marigold)}
+.ev .t small{font-size:16px;margin-left:4px}
+.ev h3{font-size:26px;margin:14px 0 8px}
+.ev p{margin:0 0 16px;color:var(--soft)}
+.ev .meta{font-size:14px;font-weight:700;border-top:1px dashed var(--line);padding-top:12px}
+.rail{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--marigold));margin:0 0 26px}
+@media(max-width:860px){.events{grid-template-columns:1fr}}
+</style>
+<section class="celebration wrap" id="celebration">
+  <div class="sec-head"><div class="lead">The celebration</div><h2>One evening by the backwaters</h2><p>Saturday, 13 February 2027 · Village Canopy, Kumbalangi</p></div>
+  <div class="rail"></div>
+  <div class="events" id="events"></div>
+</section>
+
+<style>
+.venue{background:var(--deep);color:#f3ead6}
+.venue .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.venue h2{font-size:clamp(34px,5vw,52px);margin:8px 0 14px}
+.venue .lead{color:var(--gold);font-weight:700;font-size:15px}
+.venue p{max-width:52ch;opacity:.9}
+.venue .art{border-radius:24px;overflow:hidden;border:1px solid rgba(217,164,65,.4)}
+.venue .art svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.venue .wrap{grid-template-columns:1fr}}
+</style>
+<section class="venue" id="venue"><div class="wrap">
+  <div>
+    <div class="lead">The venue</div>
+    <h2>Village Canopy, Kumbalangi</h2>
+    <p>Kerala's model tourism village, where Chinese fishing nets line the backwaters and the evening light turns the water gold. We'll gather here from 5 PM.</p>
+    <p><b>Saturday, 13 February 2027 · 5:00 PM onwards</b></p>
+    <div class="actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+      <a class="btn" href="https://share.google/oylsZMyoqU1ENFjGH" target="_blank" rel="noopener">Open in Google Maps</a>
+      <button class="btn ghost" id="copyVenue">Copy map link</button>
+    </div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 560 360" role="img" aria-label="Map pin over the Kumbalangi backwaters">
+      <rect width="560" height="360" fill="#0d3a3a"/>
+      <path d="M0 220 C90 190 160 250 260 222 S430 170 560 205 V360 H0Z" fill="#14504d"/>
+      <path d="M0 262 C120 240 200 290 300 266 S470 228 560 250" stroke="#2d6c66" stroke-width="2" fill="none"/>
+      <path d="M60 120 C150 100 210 150 300 130 S470 90 540 120" stroke="#1c5a56" stroke-width="18" fill="none" stroke-linecap="round"/>
+      <g stroke="#d9a441" stroke-width="3" fill="none"><path d="M90 222 L130 160 L170 176 M130 160 Q142 196 150 214 Q160 196 170 176"/><path d="M420 200 L455 145 L492 158 M455 145 Q466 176 472 194 Q482 176 492 158"/></g>
+      <circle cx="290" cy="196" r="46" fill="#e8892b" opacity=".18"/>
+      <path d="M290 210 c-24-30-34-46-34-62 a34 34 0 0 1 68 0 c0 16-10 32-34 62z" fill="#e8892b"/>
+      <circle cx="290" cy="148" r="12" fill="#0d3a3a"/>
+      <text x="290" y="244" text-anchor="middle" fill="#f3ead6" font-family="Fraunces, serif" font-size="20">Village Canopy</text>
+      <text x="290" y="266" text-anchor="middle" fill="#d9a441" font-family="Manrope, sans-serif" font-size="13">Kumbalangi, Kochi</text>
+    </svg>
+  </div>
+</div></section>
+<div class="kasavu"></div>
+
+<style>
+.wishes{padding:88px 0}
+.gb{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:start}
+form.card,.wall{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+label{display:block;font-size:14px;font-weight:700;margin:0 0 6px}
+input,textarea,select{width:100%;font:16px Manrope,sans-serif;color:var(--ink);background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:16px}
+textarea{min-height:120px;resize:vertical}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.swatches button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--ivory);color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.swatches button i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.swatches button[aria-pressed=true]{border-color:var(--marigold)}
+.wall-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.wall-head h3{font-size:24px}
+.note{font-size:13px;color:var(--soft);margin:-6px 0 14px}
+.wish{border-radius:16px;padding:18px 18px 14px;margin-bottom:14px;background:var(--ivory);border-left:5px solid var(--acc,#d9a441)}
+.wish .who{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
+.wish .who b{font-size:16px}.wish .who span{color:var(--soft)}
+.wish p{font:italic 17px/1.55 Fraunces,serif;margin:10px 0}
+.wish button{min-height:40px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:0 14px;font:600 14px Manrope,sans-serif;cursor:pointer}
+#wishList{max-height:640px;overflow:auto}
+@media(max-width:860px){.gb{grid-template-columns:1fr}}
+.petal{position:fixed;top:-30px;z-index:50;pointer-events:none;width:14px;height:10px;border-radius:70% 0 70% 0;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+</style>
+<section class="wishes wrap" id="wishes">
+  <div class="sec-head"><div class="lead">Love notes</div><h2>Bless the couple</h2><p>Share a sweet story, some advice for Goyi &amp; Sree, or simply your wishes.</p></div>
+  <div class="gb">
+    <form class="card" id="wishForm">
+      <label for="wName">Your name</label><input id="wName" required maxlength="60" autocomplete="name">
+      <label for="wRel">Relationship</label>
+      <select id="wRel"><option>Friend</option><option>Best friend</option><option>Family</option><option>Well wisher</option><option>Colleague</option></select>
+      <label for="wMsg">Your wish or memory</label><textarea id="wMsg" required maxlength="600"></textarea>
+      <label>Card colour</label>
+      <div class="swatches" id="swatches"></div>
+      <button class="btn" type="submit" style="width:100%">Pin wish to the wall</button>
+    </form>
+    <div class="wall">
+      <div class="wall-head"><h3>Blessings &amp; stories (<span id="wCount">0</span>)</h3><button class="btn ghost" type="button" id="shower" style="min-height:42px">Shower petals</button></div>
+      <p class="note" id="wallNote"></p>
+      <div id="wishList"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#f3ead6;text-align:center;padding:56px 20px 40px}
+footer .mono{font-size:40px;display:block}
+footer h3{font-family:Italiana,serif;font-weight:400;font-size:30px;margin:6px 0}
+footer p{margin:6px 0;opacity:.85}
+footer .tags{color:var(--gold);font-weight:700}
+footer small{display:block;margin-top:22px;opacity:.6}
+</style>
+<footer>
+  <span class="mono">G &amp; S</span>
+  <h3>Sreenath &amp; Gopika</h3>
+  <p>13 February 2027 · Village Canopy, Kumbalangi</p>
+  <p class="tags">#GoyiSreeAdventure &nbsp; #SreeGoyiWedding2027</p>
+  <small>Designed with love · © Finearch</small>
+</footer>
+
+<style>
+dialog{border:0;border-radius:24px;padding:0;max-width:460px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 40px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(5,26,26,.65)}
+dialog .in{padding:28px}
+dialog h3{font-size:30px;margin-bottom:6px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.seg.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.seg button{min-height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--ivory);color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--marigold);background:color-mix(in srgb,var(--marigold) 16%,var(--ivory))}
+.x{position:absolute;right:14px;top:12px;width:44px;height:44px;border:0;background:transparent;color:var(--ink);font-size:26px;cursor:pointer}
+#rsvpDone p{margin:0 0 16px}
+</style>
+<dialog id="rsvp">
+  <button class="x" type="button" aria-label="Close" data-close>×</button>
+  <form class="in" id="rsvpForm" method="dialog">
+    <h3>Will you join us?</h3>
+    <p style="margin:0 0 18px;color:var(--soft)">13 February 2027 · Village Canopy, Kumbalangi</p>
+    <label for="rName">Your name</label><input id="rName" required maxlength="60" autocomplete="name">
+    <label>Attendance</label>
+    <div class="seg" id="rAtt"><button type="button" aria-pressed="true" data-v="Joyfully accepts">Joyfully accept</button><button type="button" aria-pressed="false" data-v="Regretfully declines">Regretfully decline</button></div>
+    <div id="guestsWrap"><label>Number of guests</label>
+    <div class="seg five" id="rGuests"><button type="button" aria-pressed="true">1</button><button type="button" aria-pressed="false">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button><button type="button" aria-pressed="false">5+</button></div></div>
+    <label for="rNote">A note (optional)</label><input id="rNote" maxlength="200">
+    <button class="btn" type="submit" style="width:100%">Confirm my attendance</button>
+  </form>
+  <div class="in" id="rsvpDone" hidden>
+    <h3>Thank you!</h3>
+    <p id="rsvpMsg"></p>
+    <a class="btn" id="waLink" target="_blank" rel="noopener" style="width:100%">Send RSVP on WhatsApp</a>
+    <p style="font-size:13px;color:var(--soft);margin-top:12px">WhatsApp opens with your RSVP typed out; pick Sree or Goyi's chat and press send.</p>
+  </div>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// photos: show a soft placeholder until a photo file exists
+document.querySelectorAll('img[data-photo]').forEach(img=>{
+  const fail=()=>{img.remove();const s=img.parentElement?.querySelector('span[hidden]');if(s)s.hidden=false};
+  img.addEventListener('error',fail);
+  if(img.complete&&!img.naturalWidth)fail();
+});
+
+// countdown
+const target=new Date('2027-02-13T17:00:00+05:30').getTime();
+const tick=()=>{let d=Math.max(0,target-Date.now())/1000;
+  $('cd-d').textContent=Math.floor(d/86400);$('cd-h').textContent=Math.floor(d%86400/3600);
+  $('cd-m').textContent=Math.floor(d%3600/60);$('cd-s').textContent=Math.floor(d%60)};
+tick();setInterval(tick,1000);
+
+// events
+const events=[
+  {t:'5:00',ap:'PM',h:'Muhurtham',p:'The sacred wedding rituals, exchanging of garlands, and blessings of elders.'},
+  {t:'7:00',ap:'PM',h:'The grand feast',p:'Join us for the feast, celebrating our union with delightful flavours and warm conversations.'},
+  {t:'8:00',ap:'PM',h:'Reception & dance',p:"An intimate evening filled with joy, music and hearty laughs. Let's make it a night to remember!"}];
+$('events').innerHTML=events.map(e=>`<article class="ev"><div class="t">${e.t}<small>${e.ap} onwards</small></div><h3>${e.h.replace('&','&amp;')}</h3><p>${e.p}</p><div class="meta">13 Feb 2027 · <a href="https://share.google/oylsZMyoqU1ENFjGH" target="_blank" rel="noopener">Village Canopy, Kumbalangi</a></div></article>`).join('');
+
+// copy venue link
+$('copyVenue').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('https://share.google/oylsZMyoqU1ENFjGH');e.target.textContent='Link copied'}catch{e.target.textContent='share.google/oylsZMyoqU1ENFjGH'}});
+
+// guestbook
+const accents=[['Gold','#d9a441'],['Marigold','#e8892b'],['Lagoon','#2f7f78'],['Rose','#c4566e']];
+let acc=accents[0][1];
+$('swatches').innerHTML=accents.map(([n,c],i)=>`<button type="button" aria-pressed="${i==0}" data-c="${c}"><i style="background:${c}"></i>${n}</button>`).join('');
+$('swatches').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;acc=b.dataset.c;[...$('swatches').children].forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const seed={id:'seed',name:'Sreenath',rel:'Family',msg:'What started with a single match grew into friendship, deepened into love, and became a lifelong partnership. Our journey continues into eternity.',acc:'#d9a441',at:Date.parse('2026-06-07'),hearts:0};
+let wishes=[],db=null,local=[];
+try{local=JSON.parse(localStorage.getItem('gs-wishes')||'[]')}catch{}
+const render=()=>{const all=[...wishes,...local.filter(l=>!wishes.some(w=>w.id===l.id)),seed].sort((a,b)=>b.at-a.at);
+  $('wCount').textContent=all.length;
+  $('wishList').innerHTML=all.map(w=>`<div class="wish" style="--acc:${/^#[0-9a-f]{6}$/i.test(w.acc)?w.acc:'#d9a441'}"><div class="who"><b>${esc(w.name)}</b><span>${esc(w.rel)} · ${new Date(w.at).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}</span></div><p>"${esc(w.msg)}"</p><button type="button" data-heart="${esc(w.id)}">♥ ${Number(w.hearts)||0}</button></div>`).join('')};
+render();
+$('wallNote').textContent='Wishes you pin here are saved on this device.';
+$('wishForm').addEventListener('submit',async e=>{e.preventDefault();
+  const w={id:'w'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:$('wName').value.trim(),rel:$('wRel').value,msg:$('wMsg').value.trim(),acc,at:Date.now(),hearts:0};
+  if(!w.name||!w.msg)return;
+  let saved=false;
+  if(db){try{await db.doc('wishes/'+w.id).set(w);saved=true}catch{}}
+  if(!saved){local.push(w);try{localStorage.setItem('gs-wishes',JSON.stringify(local))}catch{}render()}
+  e.target.reset();petals(30);});
+$('wishList').addEventListener('click',async e=>{const b=e.target.closest('[data-heart]');if(!b)return;const id=b.dataset.heart;
+  const w=wishes.find(x=>x.id===id)||local.find(x=>x.id===id)||(id==='seed'?seed:null);if(!w)return;
+  w.hearts=(Number(w.hearts)||0)+1;b.textContent='♥ '+w.hearts;petals(8);
+  if(db&&wishes.includes(w)){try{await db.doc('wishes/'+id).update({hearts:w.hearts})}catch{}}
+  else if(local.includes(w)){try{localStorage.setItem('gs-wishes',JSON.stringify(local))}catch{}}});
+(async()=>{try{db=await window.claude?.use?.('db')}catch{db=null}
+  if(!db)return;
+  try{db.collection('wishes').onSnapshot(s=>{wishes=s.docs.map(d=>({...d.data(),id:d.id}));$('wallNote').textContent='Wishes pinned here appear on the shared wall.';render()},()=>{db=null})}catch{db=null}})();
+
+// petals
+const petals=n=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const cs=['#e8892b','#d9a441','#f4c26b','#c4566e','#fff1d6'];
+  for(let i=0;i<n;i++){const p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.background=cs[i%cs.length];p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.animationDuration=(3+Math.random()*3)+'s';p.style.animationDelay=Math.random()*1.2+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),7500)}};
+$('shower').addEventListener('click',()=>petals(60));
+
+// RSVP
+const dlg=$('rsvp');let att='Joyfully accepts',guests='1';
+document.querySelectorAll('[data-rsvp]').forEach(b=>b.addEventListener('click',()=>{$('rsvpForm').hidden=false;$('rsvpDone').hidden=true;dlg.showModal()}));
+dlg.querySelector('[data-close]').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const seg=(el,fn)=>el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...el.children].forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b)});
+seg($('rAtt'),b=>{att=b.dataset.v;$('guestsWrap').hidden=att!=='Joyfully accepts'});
+seg($('rGuests'),b=>guests=b.textContent);
+$('rsvpForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('rName').value.trim();if(!name)return;const note=$('rNote').value.trim();
+  const r={name,att,guests:att==='Joyfully accepts'?guests:'0',note,at:Date.now()};
+  if(db){try{await db.doc('rsvps/r'+Date.now().toString(36)).set(r)}catch{}}
+  const text=`RSVP for Goyi & Sree's wedding (13 Feb 2027, Village Canopy, Kumbalangi)\nName: ${name}\n${att}${att==='Joyfully accepts'?`, guests: ${guests}`:''}${note?`\nNote: ${note}`:''}`;
+  $('waLink').href='https://wa.me/?text='+encodeURIComponent(text);
+  $('rsvpMsg').textContent=att==='Joyfully accepts'?`We can't wait to celebrate with you, ${name}! One last step: send your RSVP to us on WhatsApp.`:`We'll miss you, ${name}. Thank you for letting us know; please send it to us on WhatsApp.`;
+  $('rsvpForm').hidden=true;$('rsvpDone').hidden=false;e.target.reset();if(att==='Joyfully accepts')petals(40)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#wName,#wRel,#wMsg,#rName,#rNote').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
