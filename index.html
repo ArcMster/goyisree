@@ -69,6 +69,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3436"/><stop offset=".55" stop-color="#155250"/><stop offset=".78" stop-color="#c7793a"/><stop offset="1" stop-color="#e8a24b"/></linearGradient>
       <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743c"/><stop offset=".25" stop-color="#2a4f4a"/><stop offset="1" stop-color="#072424"/></linearGradient>
+      <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="7" height="7" fill="#082222" fill-opacity=".18"/><path d="M0 0H7M0 0V7" stroke="#082222" stroke-width=".9"/></pattern>
       <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a"/><stop offset=".6" stop-color="#f2a548" stop-opacity=".9"/><stop offset="1" stop-color="#f2a548" stop-opacity="0"/></radialGradient>
     </defs>
     <rect width="1440" height="700" fill="url(#sky)"/>
@@ -78,23 +79,23 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
       <path d="M0 700 C120 660 200 672 300 690 L300 700Z"/>
       <path d="M520 700 c40-30 90-34 140-10 c30-26 80-22 110 10Z"/>
     </g>
-    <g fill="#082222">
-      <path d="M1300 700 l4-120 6 0 4 120z"/><path d="M1282 590 q30-60 60-2 q-30-20-60 2z"/><path d="M1270 615 q35-45 72 0 q-36-15-72 0z"/>
-      <path d="M1380 700 l3-150 6 0 3 150z"/><path d="M1360 560 q34-62 68 0 q-34-22-68 0z"/><path d="M1352 588 q40-48 82 0 q-40-16-82 0z"/>
-      <path d="M40 700 l3-130 5 0 3 130z"/><path d="M22 580 q28-56 58 0 q-28-18-58 0z"/>
-    </g>
-    <g stroke="#082222" stroke-width="5" fill="none" stroke-linecap="round">
-      <path d="M760 705 L900 430 M760 705 L1040 470 M900 430 L1040 470"/>
-      <path d="M900 430 Q930 560 960 640 Q1000 560 1040 470"/>
-    </g>
-    <g stroke="#082222" stroke-width="1.4" fill="none" opacity=".85">
-      <path d="M900 430 L960 640 L1040 470 M915 470 L1025 500 M930 520 L1008 540 M944 575 L990 590"/>
-      <path d="M920 450 L952 620 M980 452 L968 630 M1010 462 L980 615"/>
-    </g>
-    <g stroke="#082222" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
-      <path d="M300 705 L380 540 M300 705 L470 560 M380 540 L470 560"/>
-      <path d="M380 540 Q400 610 418 655 Q445 610 470 560"/>
-    </g>
+    <symbol id="cnet" viewBox="0 0 440 320" overflow="visible">
+      <g fill="#082222" stroke="#082222" stroke-linecap="round">
+        <path d="M0 290h98v9H0z" stroke="none"/>
+        <path d="M8 299v22M36 299v22M64 299v22M92 299v22" stroke-width="3" fill="none"/>
+        <path d="M73 293 L327 57 L334 64 L85 293Z" stroke="none"/>
+        <path d="M80 290 L104 150" stroke-width="4" fill="none"/>
+        <path d="M104 150 L22 272 L22 290 M104 150 L190 188 M104 150 L260 125 M104 150 L330 62" stroke-width="1.3" fill="none"/>
+        <path d="M40 245v26M55 223v38M70 201v50" stroke-width="1.2" fill="none"/>
+        <ellipse cx="40" cy="276" rx="7" ry="6" stroke="none"/><ellipse cx="55" cy="266" rx="7" ry="6" stroke="none"/><ellipse cx="70" cy="256" rx="7" ry="6" stroke="none"/>
+        <path d="M330 62 L236 214 M330 62 L300 238 M330 62 L404 226 M330 62 L426 196" stroke-width="3" fill="none"/>
+        <path d="M236 214 Q262 258 300 238 Q352 272 404 226 Q418 212 426 196 Q330 226 236 214Z" fill="url(#mesh)" stroke-width="1.6" fill-opacity="1"/>
+        <path d="M236 214 Q320 300 426 196 M300 238 Q340 262 404 226" stroke-width="1" fill="none" opacity=".7"/>
+        <path d="M330 62 L330 40" stroke-width="3"/>
+      </g>
+    </symbol>
+    <use href="#cnet" x="1098" y="444" width="338" height="246"/>
+    <use href="#cnet" x="-66" y="546" width="198" height="144" opacity=".75"/>
     <path d="M600 760 q40 14 90 0 l-10 14 q-35 8-70 0z" fill="#061d1d"/>
     <path d="M640 760 l0-22 3 0 0 22z" fill="#061d1d"/>
     <g stroke="#f3c172" stroke-width="2" opacity=".5"><path d="M1020 720h120M1040 740h80M1055 760h50M1000 790h40"/></g>
