@@ -109,7 +109,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
       <div class="lead">We are getting married</div>
       <h1 class="names">Sreenath <em>&amp;</em> Gopika</h1>
       <blockquote>"Love is our greatest adventure, and we can't wait to start this journey together."</blockquote>
-      <div class="when"><span><b>Saturday</b> 13 February 2027</span><span><b>At</b> <a class="vlink" href="https://share.google/oylsZMyoqU1ENFjGH" target="_blank" rel="noopener">Village Canopy, Kumbalangi</a></span></div>
+      <div class="when"><span><b>Saturday</b> 13 February 2027</span><span><b>At</b> <a class="vlink" href="https://maps.app.goo.gl/SbYQ9i21hR8cKQaE7" target="_blank" rel="noopener">Village Canopy, Kumbalangi</a></span></div>
       <div class="count" id="count" aria-live="polite">
         <div><b id="cd-d">0</b><span>days</span></div><div><b id="cd-h">0</b><span>hours</span></div><div><b id="cd-m">0</b><span>mins</span></div><div><b id="cd-s">0</b><span>secs</span></div>
       </div>
@@ -230,7 +230,7 @@ nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
     <p>Kerala's model tourism village, where Chinese fishing nets line the backwaters and the evening light turns the water gold. We'll gather here from 5 PM.</p>
     <p><b>Saturday, 13 February 2027 · 5:00 PM onwards</b></p>
     <div class="actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
-      <a class="btn" href="https://share.google/oylsZMyoqU1ENFjGH" target="_blank" rel="noopener">Open in Google Maps</a>
+      <a class="btn" href="https://maps.app.goo.gl/SbYQ9i21hR8cKQaE7" target="_blank" rel="noopener">Open in Google Maps</a>
       <button class="btn ghost" id="copyVenue">Copy map link</button>
     </div>
   </div>
@@ -368,10 +368,10 @@ const events=[
   {t:'5:00',ap:'PM',h:'Muhurtham',p:'The sacred wedding rituals, exchanging of garlands, and blessings of elders.'},
   {t:'7:00',ap:'PM',h:'The grand feast',p:'Join us for the feast, celebrating our union with delightful flavours and warm conversations.'},
   {t:'8:00',ap:'PM',h:'Reception & dance',p:"An intimate evening filled with joy, music and hearty laughs. Let's make it a night to remember!"}];
-$('events').innerHTML=events.map(e=>`<article class="ev"><div class="t">${e.t}<small>${e.ap} onwards</small></div><h3>${e.h.replace('&','&amp;')}</h3><p>${e.p}</p><div class="meta">13 Feb 2027 · <a href="https://share.google/oylsZMyoqU1ENFjGH" target="_blank" rel="noopener">Village Canopy, Kumbalangi</a></div></article>`).join('');
+$('events').innerHTML=events.map(e=>`<article class="ev"><div class="t">${e.t}<small>${e.ap} onwards</small></div><h3>${e.h.replace('&','&amp;')}</h3><p>${e.p}</p><div class="meta">13 Feb 2027 · <a href="https://maps.app.goo.gl/SbYQ9i21hR8cKQaE7" target="_blank" rel="noopener">Village Canopy, Kumbalangi</a></div></article>`).join('');
 
 // copy venue link
-$('copyVenue').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('https://share.google/oylsZMyoqU1ENFjGH');e.target.textContent='Link copied'}catch{e.target.textContent='share.google/oylsZMyoqU1ENFjGH'}});
+$('copyVenue').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('https://maps.app.goo.gl/SbYQ9i21hR8cKQaE7');e.target.textContent='Link copied'}catch{e.target.textContent='maps.app.goo.gl/SbYQ9i21hR8cKQaE7'}});
 
 // guestbook
 const accents=[['Gold','#d9a441'],['Marigold','#e8892b'],['Lagoon','#2f7f78'],['Rose','#c4566e']];
