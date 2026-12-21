@@ -428,8 +428,8 @@ $('rsvpForm').addEventListener('submit',async e=>{e.preventDefault();const name=
   $('waLink').href='https://wa.me/?text='+encodeURIComponent(text);
   let saved=false;
   if(RSVP_URL){btn.disabled=true;btn.textContent='Sending…';
-    try{await fetch(RSVP_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({name,attendance:att,guests:g,note,phone})});saved=true}
-    catch{$('rErr').textContent="Couldn't reach us just now. Check your connection and try again, or send it on WhatsApp.";$('rErr').hidden=false}
+    try{const res=await fetch(RSVP_URL,{method:'POST',body:new URLSearchParams({name,attendance:att,guests:g,note,phone})});const out=await res.json();if(!out.ok)throw new Error(out.error||'not saved');saved=true}
+    catch{$('rErr').textContent="Your RSVP didn't reach us. Please try again, or send it on WhatsApp.";$('rErr').hidden=false}
     btn.disabled=false;btn.textContent='Confirm my attendance';
     if(!saved){$('waLink').className='btn';return}}
   if(db){try{await db.doc('rsvps/r'+Date.now().toString(36)).set({name,att,guests:g,note,at:Date.now()})}catch{}}
