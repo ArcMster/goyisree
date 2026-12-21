@@ -350,6 +350,8 @@ dialog h3{font-size:30px;margin-bottom:6px}
 <script>
 {
 const $=id=>document.getElementById(id);
+// Google Apps Script web app that saves RSVPs and love notes to the sheet
+const SHEET_URL='https://script.google.com/macros/s/AKfycbzm9KW3QpaEwj5Q0zouosZJ9Nj1SwUO5CSVcWDGgu_ARoef65vdCepV46Q_S9myme0n/exec';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 // photos: show a soft placeholder until a photo file exists
@@ -384,26 +386,26 @@ $('swatches').addEventListener('click',e=>{const b=e.target.closest('button');if
 const seed={id:'seed',name:'Sreenath',rel:'Family',msg:'What started with a single match grew into friendship, deepened into love, and became a lifelong partnership. Our journey continues into eternity.',acc:'#d9a441',at:Date.parse('2026-06-07'),hearts:0};
 let wishes=[],db=null,local=[];
 try{local=JSON.parse(localStorage.getItem('gs-wishes')||'[]')}catch{}
-const render=()=>{const all=[...wishes,...local.filter(l=>!wishes.some(w=>w.id===l.id)),seed].sort((a,b)=>b.at-a.at);
+const render=()=>{const all=[...wishes,...local,seed].sort((a,b)=>b.at-a.at);
   $('wCount').textContent=all.length;
   $('wishList').innerHTML=all.map(w=>`<div class="wish" style="--acc:${/^#[0-9a-f]{6}$/i.test(w.acc)?w.acc:'#d9a441'}"><div class="who"><b>${esc(w.name)}</b><span>${esc(w.rel)} · ${new Date(w.at).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}</span></div><p>"${esc(w.msg)}"</p><button type="button" data-heart="${esc(w.id)}">♥ ${Number(w.hearts)||0}</button></div>`).join('')};
-render();
-$('wallNote').textContent='Wishes you pin here are saved on this device.';
+const note=t=>$('wallNote').textContent=t;
+render();note('Loading blessings…');
+const loadWishes=async()=>{try{const o=await (await fetch(SHEET_URL+'?type=wishes')).json();if(!o.ok)throw 0;
+  wishes=(o.wishes||[]).map((w,i)=>({...w,id:'s'+i+'-'+w.at,hearts:0}));note('Every blessing pinned here is shared with all our guests.');render()}
+  catch{note("Couldn't load the shared wall right now. Please refresh in a moment.")}};
+loadWishes();
 $('wishForm').addEventListener('submit',async e=>{e.preventDefault();
-  const w={id:'w'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:$('wName').value.trim(),rel:$('wRel').value,msg:$('wMsg').value.trim(),acc,at:Date.now(),hearts:0};
+  const w={name:$('wName').value.trim(),rel:$('wRel').value,msg:$('wMsg').value.trim(),acc};
   if(!w.name||!w.msg)return;
-  let saved=false;
-  if(db){try{await db.doc('wishes/'+w.id).set(w);saved=true}catch{}}
-  if(!saved){local.push(w);try{localStorage.setItem('gs-wishes',JSON.stringify(local))}catch{}render()}
-  e.target.reset();petals(30);});
-$('wishList').addEventListener('click',async e=>{const b=e.target.closest('[data-heart]');if(!b)return;const id=b.dataset.heart;
+  const btn=e.target.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Pinning…';
+  try{const o=await (await fetch(SHEET_URL,{method:'POST',body:new URLSearchParams({type:'wish',...w})})).json();if(!o.ok)throw 0;
+    wishes.push({...w,id:'n'+Date.now(),at:Date.now(),hearts:0});render();e.target.reset();petals(30);note('Pinned! Your blessing is on the shared wall.')}
+  catch{note("Your wish couldn't be pinned just now. Please try again.")}
+  btn.disabled=false;btn.textContent='Pin wish to the wall'});
+$('wishList').addEventListener('click',e=>{const b=e.target.closest('[data-heart]');if(!b)return;const id=b.dataset.heart;
   const w=wishes.find(x=>x.id===id)||local.find(x=>x.id===id)||(id==='seed'?seed:null);if(!w)return;
-  w.hearts=(Number(w.hearts)||0)+1;b.textContent='♥ '+w.hearts;petals(8);
-  if(db&&wishes.includes(w)){try{await db.doc('wishes/'+id).update({hearts:w.hearts})}catch{}}
-  else if(local.includes(w)){try{localStorage.setItem('gs-wishes',JSON.stringify(local))}catch{}}});
-(async()=>{try{db=await window.claude?.use?.('db')}catch{db=null}
-  if(!db)return;
-  try{db.collection('wishes').onSnapshot(s=>{wishes=s.docs.map(d=>({...d.data(),id:d.id}));$('wallNote').textContent='Wishes pinned here appear on the shared wall.';render()},()=>{db=null})}catch{db=null}})();
+  w.hearts=(Number(w.hearts)||0)+1;b.textContent='♥ '+w.hearts;petals(8)});
 
 // petals
 const petals=n=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const cs=['#e8892b','#d9a441','#f4c26b','#c4566e','#fff1d6'];
@@ -418,8 +420,7 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 const seg=(el,fn)=>el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...el.children].forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b)});
 seg($('rAtt'),b=>{att=b.dataset.v;$('guestsWrap').hidden=att!=='Joyfully accepts'});
 seg($('rGuests'),b=>guests=b.textContent);
-// Paste your Google Apps Script web app URL between the quotes:
-const RSVP_URL='https://script.google.com/macros/s/AKfycbzYNgbsg_f99KhAtrf6Q7qi9oTaqDheTCIEkES-zTgJNSz4cpf8e_LyYDk7O5e0mA_I/exec';
+const RSVP_URL=SHEET_URL;
 $('rsvpForm').addEventListener('submit',async e=>{e.preventDefault();const name=$('rName').value.trim();if(!name)return;
   const note=$('rNote').value.trim(),phone=$('rPhone').value.trim(),btn=$('rSubmit');$('rErr').hidden=true;
   if($('rWeb').value){dlg.close();return}
