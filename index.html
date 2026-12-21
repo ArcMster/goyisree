@@ -302,13 +302,15 @@ footer h3{font-family:Italiana,serif;font-weight:400;font-size:30px;margin:6px 0
 footer p{margin:6px 0;opacity:.85}
 footer .tags{color:var(--gold);font-weight:700}
 footer small{display:block;margin-top:22px;opacity:.6}
+footer .powered{margin-top:6px;font-size:14px;opacity:.85}footer .powered a{color:var(--gold);font-weight:700;text-underline-offset:3px}
 </style>
 <footer>
   <span class="mono">G &amp; S</span>
   <h3>Sreenath &amp; Gopika</h3>
   <p>13 February 2027 · Village Canopy, Kumbalangi</p>
   <p class="tags">#GoyiSreeAdventure &nbsp; #SreeGoyiWedding2027</p>
-  <small>Designed with love · © Finearch</small>
+  <small>Designed with love</small>
+  <p class="powered">Powered by <a href="https://finearch.in" target="_blank" rel="noopener">Finearch</a></p>
 </footer>
 
 <style>
@@ -351,7 +353,7 @@ dialog h3{font-size:30px;margin-bottom:6px}
 {
 const $=id=>document.getElementById(id);
 // Google Apps Script web app that saves RSVPs and love notes to the sheet
-const SHEET_URL='https://script.google.com/macros/s/AKfycbyPJoQHg7cVDshH5phJcCeJPP0_gE2yIKd_Vx0kYB4SKVEEO7xXZjD9xM8wmwF6Jvik/exec';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbzYNgbsg_f99KhAtrf6Q7qi9oTaqDheTCIEkES-zTgJNSz4cpf8e_LyYDk7O5e0mA_I/exec';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 // photos: show a soft placeholder until a photo file exists
